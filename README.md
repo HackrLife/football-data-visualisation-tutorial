@@ -194,3 +194,9 @@ Please credit **HackrLife** and **Barça Futbol** if you share or republish.
 ---
 
 *Visca el Barça! 🔵🔴*
+
+---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public FBref statistics.
