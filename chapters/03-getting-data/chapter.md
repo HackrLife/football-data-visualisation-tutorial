@@ -68,7 +68,7 @@ When the file opens and the table looks right, it is tempting to start drawing. 
 
 Ask how big it is. A Euro with 24 teams has 51 matches. If your table has 38, something is missing.
 
-Look at the column names, and at what kind of value each one holds. Dates that have been read as text will sort themselves into nonsense later on.
+Look at the column names, and at what kind of value each one holds. Dates that have been read as text can end up in the wrong order later on.
 
 Then test it against something you already know. For a match, that is the score. Count the goals in the events and see whether you get the same answer.
 
@@ -98,7 +98,7 @@ You can save any table from Colab to your own computer. Keep StatsBomb's data fo
 2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/test.ipynb).** Eight exercises, mostly on Women's Euro 2025.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/answers.ipynb).** With the reasoning.
 
-Before this: [Chapter 2, getting started in Colab](../02-colab-and-python/chapter.md). Next: chapter 4, reading football data. It is being written now.
+Before this: [Chapter 2, getting started in Colab](../02-colab-and-python/chapter.md). Chapter 4, on reading football data, comes next.
 
 ---
 

@@ -46,7 +46,7 @@ There is something in between. For some matches, StatsBomb adds a snapshot to ea
 
 ## What a match looks like as events
 
-StatsBomb's record of that World Cup final has 4,407 rows, including the penalty shootout. Here is what they are.
+StatsBomb's record of that World Cup final has 4,407 rows, including the penalty shootout. Here are the most common kinds, with shots added at the bottom.
 
 ![Bar chart of the most common events in the 2022 World Cup final, led by 1,263 passes, with 38 shots](../../images/ch01-event-types.png)
 
