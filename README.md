@@ -1,202 +1,95 @@
-# football-data-visualisation-tutorial
-# Football Data Visualization Tutorial
+# Football data visualisation, from zero
 
-## Creating Professional Football Visualizations with Python
+A free course that teaches you to read football data and draw the charts analysts use. You start with a table of five friends playing five-a-side. You finish with shot maps, passing networks, radars and a full match dashboard, all built by you from real match data.
 
-**Learn to build 20 stunning data visualizations using Barcelona La Liga 2025-26 data.**
+![Bar chart of goals per match in ten international tournaments](images/ch03-goals-per-match.png)
 
----
+## Who it is for
 
-## 📁 Files Included
+Anyone who likes football and is curious about the numbers. You don't need to have written code before, or to be good at maths. If you already know some Python, skim the first two chapters and start at the third.
 
-| File                                 | Description                                                    |
-| ------------------------------------ | -------------------------------------------------------------- |
-| `barca_visualization_tutorial.ipynb` | Complete Jupyter/Colab notebook with all code and explanations |
-| `Barca_La_Liga_2025-26.csv`          | Raw data from FBref used in the tutorial                       |
-| `README.md`                          | This file — setup instructions and overview                    |
+## How it works
 
----
+Everything runs in your browser on Google Colab. There is nothing to install. You need a free Google account, and that is all.
 
-## Quick Start (Google Colab)
+Each chapter has a page to read, a lesson to run and change, a test that gives you hints, and a set of answers. You practise on small made-up examples first, then do the same thing with real matches. Charts made from made-up numbers say so in the corner.
 
-### Option 1: Upload to Colab (Recommended)
+## Chapters ready now
 
-1. Go to [Google Colab](https://colab.research.google.com)
-2. Click **File → Upload notebook**
-3. Upload `barca_visualization_tutorial.ipynb`
-4. Click **Runtime → Run all** (or run cells one-by-one with Shift+Enter)
+| | Read | Lesson | Test | Answers |
+|--|--|--|--|--|
+| 1 | [What data is, and what football data is](chapters/01-what-is-data/chapter.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/01-what-is-data/lesson.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/01-what-is-data/test.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/01-what-is-data/answers.ipynb) |
+| 2 | [Getting started in Colab and just enough Python](chapters/02-colab-and-python/chapter.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/02-colab-and-python/lesson.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/02-colab-and-python/test.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/02-colab-and-python/answers.ipynb) |
+| 3 | [Getting free football data and opening it](chapters/03-getting-data/chapter.md) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/lesson.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/test.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/answers.ipynb) |
 
-### Option 2: Open from GitHub
+## Still to come
 
-If you've hosted these files on GitHub:
-1. Go to [Google Colab](https://colab.research.google.com)
-2. Click **File → Open notebook → GitHub**
-3. Paste your repository URL
+New chapters are being added in order. The [course plan](COURSE_PLAN.md) shows what goes in each, the [catalogue](CATALOGUE.md) lists all 54 chart designs, and the [status page](STATUS.md) shows what is finished.
 
----
+**Foundations**
 
-## What You'll Build
+4. Reading football data: matches, line-ups, events, coordinates
+5. Cleaning, sorting and filtering
+6. Setting data up: grouping, per 90, percentages, percentiles, fair samples
+7. Asking a good football question
+8. Choosing the right analysis and chart
+9. Turning analysis into insight
+10. Design basics and your first finished chart
 
-### Bar Charts (5)
+**Charts**
 
-| \\# | Visualization                   | Purpose                             |
-| --- | ------------------------------- | ----------------------------------- |
-| 1   | Team xAG Pie Chart              | Show chance creation distribution   |
-| 2   | Creative Output Stacked Bar     | Compare xAG vs actual assists       |
-| 3   | xAG per 90 Bar                  | Rank players by creation quality    |
-| 4   | Assists per 90 Bar              | Rank players by assists             |
-| 5   | Progressive Actions Grouped Bar | Compare passes, carries, receptions |
+11. Shots and chances
+12. Summing up a match
+13. Passes and carries on the pitch
+14. Kinds of pass
+15. Heatmaps and zones
+16. Defending and pressing
+17. Duels and losing the ball
+18. Team shape
+19. Ranking players
+20. Comparing the crowd
+21. Change over time
+22. Moving the ball forward
+23. Pass networks
+24. Involvement in attacks
+25. Player profiles: pizza and radar
+26. Goalkeepers
+27. Set pieces
+28. Creating and finishing chances
+29. Team style and pressing
+30. Moves and moments
+31. Passing sonars and clusters
+32. Expected threat
+33. Putting it together
 
-### Player Profiles (10)
+## Where the data comes from
 
-| \\#   | Player          | Charts        |
-| ----- | --------------- | ------------- |
-| 6-7   | Lamine Yamal    | Radar + Pizza |
-| 8-9   | Pedri           | Radar + Pizza |
-| 10-11 | Raphinha        | Radar + Pizza |
-| 12-13 | Marcus Rashford | Radar + Pizza |
-| 19-20 | Fermín López    | Radar + Pizza |
+All real match data comes from [StatsBomb open data](https://github.com/statsbomb/open-data). StatsBomb gives it away for research and for people interested in the game, and this course would not exist without it.
 
-### Comparison & Analysis (5)
+<img src="assets/statsbomb-logo.png" alt="Hudl StatsBomb" width="220">
 
-| \\# | Visualization                | Purpose                |
-| --- | ---------------------------- | ---------------------- |
-| 14  | Head-to-Head Bar             | Compare top 5 creators |
-| 15  | Creator vs Finisher Scatter  | Dual threats analysis  |
-| 16  | Expected vs Actual Scatter   | Over/underperformance  |
-| 17  | Progression Style Scatter    | Passers vs carriers    |
-| 18  | Volume vs Efficiency Scatter | Minutes vs output      |
+Before you publish your own work with it, read their [user agreement](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf). Name them as your source, show their logo, don't sell the data or pass it on, and register your details at their [resource centre](https://statsbomb.com/resource-centre/). The notebooks load the data straight from StatsBomb, and none of it is stored here.
 
----
+## What is in this repo
 
-## What You'll Learn
+| Folder | What it holds |
+|--|--|
+| `chapters/` | One folder for each chapter: `chapter.md`, `lesson.ipynb`, `test.ipynb`, `answers.ipynb` |
+| `charts/` | The code behind the course's charts, including the shared style |
+| `checks/` | The marking for the tests. Contains answers |
+| `images/` | Pictures used in the chapters |
+| `assets/` | Fonts and the StatsBomb logo |
 
-- ✅ Loading and cleaning FBref data with Pandas
-- ✅ Creating pie charts with `matplotlib`
-- ✅ Building horizontal bar charts with value labels
-- ✅ Making grouped bar charts for multi-metric comparison
-- ✅ Creating radar charts for player profiles
-- ✅ Building pizza/percentile charts
-- ✅ Making scatter plots with quadrant analysis
-- ✅ Applying custom color palettes (Blaugrana theme)
-- ✅ Adding annotations and styling
-- ✅ Saving high-quality PNG exports
+To run the notebooks on your own computer, install the versions in `requirements.txt`. They match the ones on Colab when the chapters were tested.
 
----
+An earlier tutorial, 20 charts of Barcelona's 2025-26 season, is still here too. See [the Barcelona tutorial](BARCELONA_TUTORIAL.md). It uses different data and is separate from this course.
 
-## Requirements
+## Credits and licence
 
-The notebook uses standard Python data science libraries that come pre-installed in Google Colab:
+Written by Dev Das ([@HackrLife](https://github.com/HackrLife)). Use the lessons and code for your own learning and projects, change them, and share them with a credit. The course is free and will stay free.
 
-```python
-pandas       # Data manipulation
-matplotlib   # Visualization
-numpy        # Numerical operations
-```
+The data belongs to StatsBomb and is covered by their agreement, not by this one. The IBM Plex Sans font is used under the [SIL Open Font License](assets/fonts/IBM-Plex-LICENSE.txt).
 
-No additional installation required!
+This is a personal project, made in my own time. It is not connected to or endorsed by any employer, or by StatsBomb.
 
----
-
-## 📖 How to Use This Tutorial
-
-### For Learning (Recommended)
-
-1. Run each cell one-by-one (Shift + Enter)
-2. Read the markdown explanations before each code block
-3. Look at the output and understand what each line does
-4. Experiment by changing values (colors, players, metrics)
-
-### For Quick Results
-
-1. Click **Runtime → Run all**
-2. Scroll through to see all 20 visualizations
-3. Download any charts you want to use
-
----
-
-## Color Palette Used
-
-| Color           | Hex Code  | Usage                  |
-| --------------- | --------- | ---------------------- |
-| Barça Blue      | `#004D98` | Primary                |
-| Barça Red       | `#A50044` | Secondary              |
-| Gold            | `#EDBB00` | Accent                 |
-| Dark Background | `#1a1a2e` | Chart backgrounds      |
-| Fermín Green    | `#00C853` | Fermín López highlight |
-
-Feel free to customize these for your own team!
-
----
-
-## Data Source
-
-Data is from [FBref.com](https://fbref.com) — Barcelona La Liga 2025-26 season through Matchday 19.
-
-### How to Get Your Own Data
-
-1. Go to [FBref.com](https://fbref.com)
-2. Navigate to your team's page
-3. Find the stats table you want
-4. Click **"Share & Export"** → **"Get table as CSV"**
-5. Save and upload to Colab
-
----
-
-## Tips for Customisation
-
-### Change Teams
-Replace the data in Section 4 with your team's stats.
-
-### Change Colors
-Update the color constants in Section 2:
-```python
-BARCA_BLUE = '#004D98'  # Change to your team's color
-BARCA_RED = '#A50044'   # Change to your team's color
-```
-
-### Add More Players
-Add names to the `TOP5_CREATORS` list and update `PLAYER_COLORS` dictionary.
-
-### Different Metrics
-FBref has many more stats! Try:
-- Defensive: tackles, interceptions, blocks
-- Passing: pass completion %, key passes
-- Shooting: shots, xG, shot accuracy
-
----
-
-## Credits
-
-**Created by:** HackrLife  
-**Newsletter:** [Barça Futbol](https://barcafutbol.substack.com)  
-**Data Source:** [FBref.com](https://fbref.com)
-
----
-
-## Get More Content
-
-For weekly tactical analysis, data visualizations, and Barcelona insights:
-
-**Subscribe to Barça Futbol** → [barcafutbol.substack.com](https://barcafutbol.substack.com)
-
----
-
-## 📄 License
-
-This tutorial is provided free for educational purposes. Feel free to:
-- ✅ Use for personal learning
-- ✅ Modify for your own projects
-- ✅ Share with attribution
-
-Please credit **HackrLife** and **Barça Futbol** if you share or republish.
-
----
-
-*Visca el Barça! 🔵🔴*
-
----
-
-## About this work
-
-Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public FBref statistics.
+Found a mistake? [Open an issue](https://github.com/HackrLife/football-data-visualisation-tutorial/issues) and I will fix it.
