@@ -13,9 +13,9 @@ Chapter 2 ends with a first tiny chart, so learners see a result early.
 - [`chapters/01-what-is-data/`](chapters/01-what-is-data/chapter.md) **What data is, and what football data is** (ready)
 - [`chapters/02-colab-and-python/`](chapters/02-colab-and-python/chapter.md) **Getting started in Colab and just enough Python** (ready)
 - [`chapters/03-getting-data/`](chapters/03-getting-data/chapter.md) **Getting free football data and opening it** (ready)
-- `chapters/04-reading-data/` **Reading football data: matches, line-ups, events, coordinates**
-- `chapters/05-cleaning/` **Cleaning, sorting and filtering**
-- `chapters/06-setting-up/` **Setting data up: grouping, per 90, percentages, percentiles, fair samples**
+- [`chapters/04-reading-data/`](chapters/04-reading-data/chapter.md) **Reading football data: matches, line-ups, events, coordinates** (ready)
+- [`chapters/05-cleaning/`](chapters/05-cleaning/chapter.md) **Cleaning, sorting and filtering** (ready)
+- [`chapters/06-setting-up/`](chapters/06-setting-up/chapter.md) **Setting data up: grouping, per 90, percentages, percentiles, fair samples** (ready)
 - `chapters/07-questions/` **Asking a good football question**
 - `chapters/08-choosing-charts/` **Choosing the right analysis and chart**
 - `chapters/09-insight/` **Turning analysis into insight**
