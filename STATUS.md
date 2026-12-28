@@ -9,9 +9,9 @@ Next: chapters 7, 8 and 9. Three chapters are added a day.
 | 1 | What data is, and what football data is | Ready | Yes | No | No |
 | 2 | Getting started in Colab and just enough Python | Ready | Yes | No | No |
 | 3 | Getting free football data and opening it | Ready | Yes | No | No |
-| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | No | No | No |
-| 5 | Cleaning, sorting and filtering | Ready | No | No | No |
-| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | No | No | No |
+| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | No | No |
+| 5 | Cleaning, sorting and filtering | Ready | Yes | No | No |
+| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | No | No |
 | 7 | Asking a good football question | Planned | No | No | No |
 | 8 | Choosing the right analysis and chart | Planned | No | No | No |
 | 9 | Turning analysis into insight | Planned | No | No | No |

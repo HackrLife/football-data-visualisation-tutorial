@@ -50,7 +50,7 @@ Here is every player at that World Cup.
 
 ![Shots per 90 against minutes for all 619 players, wildly spread on the left and settling down past 270 minutes](../../images/ch06-minutes-and-rates.png)
 
-On the left, one shot can send a player to the top of the chart or leave them at zero. Further right the dots settle.
+On the left, a single shot is the difference between zero and the top of the chart. Further right the dots settle.
 
 The usual fix is a minimum. I have used 270 minutes here, three full matches, because every team at that tournament played at least three. Over a league season you would ask for more, and 900 is a common choice.
 
