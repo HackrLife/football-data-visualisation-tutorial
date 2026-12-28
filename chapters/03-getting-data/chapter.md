@@ -98,7 +98,7 @@ You can save any table from Colab to your own computer. Keep StatsBomb's data fo
 2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/test.ipynb).** Eight exercises, mostly on Women's Euro 2025.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/03-getting-data/answers.ipynb).** With the reasoning.
 
-Before this: [Chapter 2, getting started in Colab](../02-colab-and-python/chapter.md). Chapter 4, on reading football data, comes next.
+Before this: [Chapter 2, getting started in Colab](../02-colab-and-python/chapter.md). Next: [Chapter 4, reading football data](../04-reading-data/chapter.md)
 
 ---
 

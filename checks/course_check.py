@@ -27,6 +27,13 @@ def _same(got, want):
     return got == want
 
 
+def _blank(answer):
+    """True for the three dots, and for a table column that still holds nothing else."""
+    if answer is ... or answer is None:
+        return True
+    return hasattr(answer, "iloc") and len(answer) > 0 and all(value is ... for value in answer)
+
+
 def make_check(questions):
     """Build the check() function a test notebook uses.
 
@@ -37,7 +44,7 @@ def make_check(questions):
 
     def check(number, answer=...):
         want, hint, praise = questions[number]
-        if answer is ... or answer is None:
+        if _blank(answer):
             print(f"Question {number}: nothing to mark yet. Replace the ... with your answer, "
                   "run that cell, then run this one again.")
             print("Hint:", hint)
@@ -54,8 +61,9 @@ def make_check(questions):
             if hasattr(answer, "patches"):
                 shown = "a chart that is not finished yet"
             else:
-                shown = "your function" if callable(answer) else repr(answer)
-            print(f"Question {number}: not yet. You gave {shown[:120]}.")
+                shown = "your function" if callable(answer) else " ".join(repr(answer).split())
+            shown = shown[:120] + "..." if len(shown) > 120 else shown
+            print(f"Question {number}: not yet. You gave {shown}.")
             if isinstance(answer, str) and answer.strip().replace(".", "", 1).isdigit():
                 print("That is text, because of the quote marks. Numbers go in without them.")
             print("Hint:", hint)
