@@ -86,9 +86,18 @@ An earlier tutorial, 20 charts of Barcelona's 2025-26 season, is still here too.
 
 ## Credits and licence
 
-Written by Dev Das ([@HackrLife](https://github.com/HackrLife)). Use the lessons and code for your own learning and projects, change them, and share them with a credit. The course is free and will stay free.
+Written by Dev Das ([@HackrLife](https://github.com/HackrLife)). The course is free and will stay free. You can use it, change it and share it for anything that isn't commercial:
 
-The data belongs to StatsBomb and is covered by their agreement, not by this one. The IBM Plex Sans font is used under the [SIL Open Font License](assets/fonts/IBM-Plex-LICENSE.txt).
+- **Code and notebooks:** [PolyForm Noncommercial 1.0.0](LICENSE.md). If you share them, pass on that licence and the notice line below.
+- **Written lessons and images:** [Creative Commons BY-NC 4.0](LICENSE-LESSONS.txt). Credit Dev Das, link to this page and say if you changed anything.
+
+```
+Required Notice: Copyright Dev Das (https://github.com/HackrLife/football-data-visualisation-tutorial)
+```
+
+Everything comes as it is, with no warranty. The licences set out the limits on liability.
+
+These licences don't cover other people's work. The match data and the StatsBomb logo belong to StatsBomb and come under [their agreement](https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf). The figures in the Barcelona tutorial's CSV file come from FBref. The IBM Plex Sans font is used under the [SIL Open Font License](assets/fonts/IBM-Plex-LICENSE.txt).
 
 This is a personal project, made in my own time. It is not connected to or endorsed by any employer, or by StatsBomb.
 

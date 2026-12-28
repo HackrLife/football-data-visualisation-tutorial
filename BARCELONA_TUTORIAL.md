@@ -184,12 +184,9 @@ For weekly tactical analysis, data visualizations, and Barcelona insights:
 
 ## 📄 License
 
-This tutorial is provided free for educational purposes. Feel free to:
-- ✅ Use for personal learning
-- ✅ Modify for your own projects
-- ✅ Share with attribution
+This tutorial is free to use, change and share for anything that isn't commercial. The notebook comes under [PolyForm Noncommercial 1.0.0](LICENSE.md), and this page under [Creative Commons BY-NC 4.0](LICENSE-LESSONS.txt). The FBref figures are not covered by either.
 
-Please credit **HackrLife** and **Barça Futbol** if you share or republish.
+Please credit **Dev Das (HackrLife)** and **Barça Futbol** if you share or republish.
 
 ---
 
