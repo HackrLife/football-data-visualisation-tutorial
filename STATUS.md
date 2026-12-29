@@ -1,20 +1,20 @@
 # Status
 
-Chapters finished: 6 of 33. Updated 28 December 2026.
+Chapters finished: 9 of 33. Updated 29 December 2026.
 
-Next: chapters 7, 8 and 9. Three chapters are added a day.
+Next: chapters 10, 11 and 12. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
-| 1 | What data is, and what football data is | Ready | Yes | No | No |
-| 2 | Getting started in Colab and just enough Python | Ready | Yes | No | No |
-| 3 | Getting free football data and opening it | Ready | Yes | No | No |
-| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | No | No |
-| 5 | Cleaning, sorting and filtering | Ready | Yes | No | No |
-| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | No | No |
-| 7 | Asking a good football question | Planned | No | No | No |
-| 8 | Choosing the right analysis and chart | Planned | No | No | No |
-| 9 | Turning analysis into insight | Planned | No | No | No |
+| 1 | What data is, and what football data is | Ready | Yes | Yes | No |
+| 2 | Getting started in Colab and just enough Python | Ready | Yes | Yes | No |
+| 3 | Getting free football data and opening it | Ready | Yes | Yes | No |
+| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | Yes | No |
+| 5 | Cleaning, sorting and filtering | Ready | Yes | Yes | No |
+| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | Yes | No |
+| 7 | Asking a good football question | Ready | Yes | No | No |
+| 8 | Choosing the right analysis and chart | Ready | Yes | No | No |
+| 9 | Turning analysis into insight | Ready | Yes | No | No |
 | 10 | Design basics and your first finished chart | Planned | No | No | No |
 | 11 | Shots and chances | Planned | No | No | No |
 | 12 | Summing up a match | Planned | No | No | No |

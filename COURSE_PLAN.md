@@ -16,9 +16,9 @@ Chapter 2 ends with a first tiny chart, so learners see a result early.
 - [`chapters/04-reading-data/`](chapters/04-reading-data/chapter.md) **Reading football data: matches, line-ups, events, coordinates** (ready)
 - [`chapters/05-cleaning/`](chapters/05-cleaning/chapter.md) **Cleaning, sorting and filtering** (ready)
 - [`chapters/06-setting-up/`](chapters/06-setting-up/chapter.md) **Setting data up: grouping, per 90, percentages, percentiles, fair samples** (ready)
-- `chapters/07-questions/` **Asking a good football question**
-- `chapters/08-choosing-charts/` **Choosing the right analysis and chart**
-- `chapters/09-insight/` **Turning analysis into insight**
+- [`chapters/07-questions/`](chapters/07-questions/chapter.md) **Asking a good football question** (ready)
+- [`chapters/08-choosing-charts/`](chapters/08-choosing-charts/chapter.md) **Choosing the right analysis and chart** (ready)
+- [`chapters/09-insight/`](chapters/09-insight/chapter.md) **Turning analysis into insight** (ready)
 - `chapters/10-design-basics/` **Design basics and your first finished chart**
 
 ## Chart chapters
