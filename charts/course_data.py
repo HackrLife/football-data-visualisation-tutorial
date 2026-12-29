@@ -10,6 +10,7 @@ so a file is only downloaded once in a session.
 """
 import json
 import os
+import time
 
 import pandas as pd
 import requests
@@ -21,7 +22,11 @@ def get_raw(path):
     """Open one file, for example get_raw("lineups/3943043.json")."""
     local = os.path.join("statsbomb_files", path)
     if not os.path.exists(local):
-        answer = requests.get(DATA + path)
+        for wait in (0, 5, 20, 60):               # GitHub asks us to slow down now and then
+            time.sleep(wait)
+            answer = requests.get(DATA + path)
+            if answer.status_code != 429:         # 429 means "too many requests"
+                break
         answer.raise_for_status()
         os.makedirs(os.path.dirname(local), exist_ok=True)
         with open(local, "wb") as file:

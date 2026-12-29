@@ -28,10 +28,15 @@ def _same(got, want):
 
 
 def _blank(answer):
-    """True for the three dots, and for a table column that still holds nothing else."""
+    """True for the three dots, and for a list or part of a table that still holds nothing else."""
     if answer is ... or answer is None:
         return True
-    return hasattr(answer, "iloc") and len(answer) > 0 and all(value is ... for value in answer)
+    if isinstance(answer, (list, tuple)):
+        return len(answer) > 0 and all(value is ... for value in answer)
+    if hasattr(answer, "iloc"):
+        values = answer.to_numpy().ravel()
+        return len(values) > 0 and all(value is ... for value in values)
+    return False
 
 
 def make_check(questions):
