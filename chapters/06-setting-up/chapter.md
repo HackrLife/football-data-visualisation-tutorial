@@ -91,7 +91,7 @@ Your reader will want the same four answers, so put as many of them on the chart
 2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/06-setting-up/test.ipynb).** Eight exercises, ending with the busiest shooters at Euro 2024.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/06-setting-up/answers.ipynb).** With the reasoning.
 
-Before this: [Chapter 5, cleaning data](../05-cleaning/chapter.md). Chapter 7, on asking a good football question, comes next.
+Before this: [Chapter 5, cleaning data](../05-cleaning/chapter.md). Next: [Chapter 7, asking a good football question](../07-questions/chapter.md)
 
 ---
 
