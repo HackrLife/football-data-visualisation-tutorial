@@ -19,12 +19,12 @@ Chapter 2 ends with a first tiny chart, so learners see a result early.
 - [`chapters/07-questions/`](chapters/07-questions/chapter.md) **Asking a good football question** (ready)
 - [`chapters/08-choosing-charts/`](chapters/08-choosing-charts/chapter.md) **Choosing the right analysis and chart** (ready)
 - [`chapters/09-insight/`](chapters/09-insight/chapter.md) **Turning analysis into insight** (ready)
-- `chapters/10-design-basics/` **Design basics and your first finished chart**
+- [`chapters/10-design-basics/`](chapters/10-design-basics/chapter.md) **Design basics and your first finished chart** (ready)
 
 ## Chart chapters
 
-- `chapters/11-shots-and-chances/` **Shots and chances**: Shot map, Shots conceded map, Cumulative xG timeline
-- `chapters/12-match-summary/` **Summing up a match**: Match stats bars, Player comparison table
+- [`chapters/11-shots-and-chances/`](chapters/11-shots-and-chances/chapter.md) **Shots and chances** (ready): Shot map, Shots conceded map, Cumulative xG timeline
+- [`chapters/12-match-summary/`](chapters/12-match-summary/chapter.md) **Summing up a match** (ready): Match stats bars, Player comparison table
 - `chapters/13-passes-and-carries/` **Passes and carries on the pitch**: Pass map, Passes into the box, Carry map
 - `chapters/14-kinds-of-pass/` **Kinds of pass**: Cross map, Through ball and switch map, Ball receipt map
 - `chapters/15-heatmaps-zones/` **Heatmaps and zones**: Touch heatmap, Zone grid map, Heatmap compared with average

@@ -1,16 +1,16 @@
 # Chart catalogue
 
-54 designs. All use StatsBomb open data. Status for every design: planned, not yet coded.
+54 designs. All use StatsBomb open data. "Ready" means the design is taught in its chapter and its code is in `charts/`. "Planned" means not yet coded.
 
 "To be added" means no public example page has been chosen yet.
 
 | # | Design | Question it answers | Seen at | Open data needed | Example | Difficulty | Chapter | Status |
 |--|--|--|--|--|--|--|--|--|
-| 1 | Shot map | Where did the shots come from and how good were they? | To be added | shot location, outcome, xG; penalty shootout left out | 2022 World Cup final, match 3869685 | Easy | 11 | Planned |
-| 2 | Shots conceded map | Where do opponents shoot from against this team? | To be added | opponent shot location, outcome, xG | Premier League 2015/16 (380 matches) | Easy | 11 | Planned |
-| 3 | Cumulative xG timeline | How did the balance of chances change during the match? | [Opta Analyst match report](https://theanalyst.com/articles/manchester-city-vs-chelsea-stats-premier-league-december-2026) | shot minute, team, xG, outcome; penalty shootout left out | 2022 World Cup final, match 3869685 | Easy | 11 | Planned |
-| 4 | Match stats bars | How did the two teams compare in one match? | To be added | match event totals | Euro 2024 final, match 3943043 | Easy | 12 | Planned |
-| 5 | Player comparison table | How do a few players compare, number by number? | To be added | season events, minutes | Premier League 2015/16 (380 matches) | Easy | 12 | Planned |
+| 1 | Shot map | Where did the shots come from and how good were they? | To be added | shot location, outcome, xG; penalty shootout left out | 2022 World Cup final, match 3869685 | Easy | 11 | [Ready](chapters/11-shots-and-chances/chapter.md) |
+| 2 | Shots conceded map | Where do opponents shoot from against this team? | To be added | opponent shot location, outcome, xG | Premier League 2015/16 (380 matches) | Easy | 11 | [Ready](chapters/11-shots-and-chances/chapter.md) |
+| 3 | Cumulative xG timeline | How did the balance of chances change during the match? | [Opta Analyst match report](https://theanalyst.com/articles/manchester-city-vs-chelsea-stats-premier-league-december-2026) | shot minute, team, xG, outcome; penalty shootout left out | 2022 World Cup final, match 3869685 | Easy | 11 | [Ready](chapters/11-shots-and-chances/chapter.md) |
+| 4 | Match stats bars | How did the two teams compare in one match? | To be added | match event totals | Euro 2024 final, match 3943043 | Easy | 12 | [Ready](chapters/12-match-summary/chapter.md) |
+| 5 | Player comparison table | How do a few players compare, number by number? | To be added | season events, minutes | Premier League 2015/16 (380 matches) | Easy | 12 | [Ready](chapters/12-match-summary/chapter.md) |
 | 6 | Pass map | Where did one player pass the ball? | To be added | pass start, end, outcome | Euro 2024 final, match 3943043 | Easy | 13 | Planned |
 | 7 | Passes into the box | Who gets the ball into the penalty area? | To be added | pass start, end, outcome | Bayer Leverkusen, Bundesliga 2023/24 (34 matches) | Easy | 13 | Planned |
 | 8 | Carry map | Where did a player run with the ball? | To be added | carry start and end | Euro 2024 final, match 3943043 | Easy | 13 | Planned |

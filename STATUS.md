@@ -1,8 +1,8 @@
 # Status
 
-Chapters finished: 9 of 33. Updated 29 December 2026.
+Chapters finished: 12 of 33. Updated 30 December 2026.
 
-Next: chapters 10, 11 and 12. Three chapters are added a day.
+Next: chapters 13, 14 and 15. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
@@ -15,9 +15,9 @@ Next: chapters 10, 11 and 12. Three chapters are added a day.
 | 7 | Asking a good football question | Ready | Yes | No | No |
 | 8 | Choosing the right analysis and chart | Ready | Yes | No | No |
 | 9 | Turning analysis into insight | Ready | Yes | No | No |
-| 10 | Design basics and your first finished chart | Planned | No | No | No |
-| 11 | Shots and chances | Planned | No | No | No |
-| 12 | Summing up a match | Planned | No | No | No |
+| 10 | Design basics and your first finished chart | Ready | Yes | No | No |
+| 11 | Shots and chances | Ready | Yes | No | No |
+| 12 | Summing up a match | Ready | Yes | No | No |
 | 13 | Passes and carries on the pitch | Planned | No | No | No |
 | 14 | Kinds of pass | Planned | No | No | No |
 | 15 | Heatmaps and zones | Planned | No | No | No |
