@@ -85,7 +85,7 @@ And leave out the ones that don't hold up. If question two or three finishes off
 2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/09-insight/test.ipynb).** Eight exercises. The last four check the World Cup result on Women's Euro 2025.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/09-insight/answers.ipynb).** With the reasoning.
 
-Before this: [Chapter 8, choosing the right analysis and chart](../08-choosing-charts/chapter.md). Chapter 10, on design basics and your first finished chart, comes next.
+Before this: [Chapter 8, choosing the right analysis and chart](../08-choosing-charts/chapter.md). Next: [Chapter 10, design basics and your first finished chart](../10-design-basics/chapter.md)
 
 ---
 

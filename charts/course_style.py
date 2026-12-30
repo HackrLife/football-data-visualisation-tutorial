@@ -1,10 +1,11 @@
 """The look shared by every chart in the course.
 
 What is in here:
-    new_chart()    a blank chart with a title and the course fonts
-    draw_pitch()   a football pitch in StatsBomb's measurements (120 by 80)
-    draw_move()    one passing move, numbered from the first pass to the shot
-    add_credit()   the credit line at the bottom
+    new_chart()         a blank chart with a title and the course fonts
+    draw_pitch()        a football pitch in StatsBomb's measurements (120 by 80)
+    draw_half_pitch()   the attacking end, turned so that the goal is at the top
+    draw_move()         one passing move, numbered from the first pass to the shot
+    add_credit()        the credit line at the bottom
 
 You do not need to read this file to follow the course. Chapter 10 takes it
 apart line by line.
@@ -114,6 +115,31 @@ def draw_pitch(ax, colour="#B8BEC8"):
     ax.scatter(60, 40, s=6, color=colour, zorder=1)
     ax.set_xlim(-3, 123)
     ax.set_ylim(83, -3)              # StatsBomb counts y from the top, so the axis is flipped
+    ax.set_aspect("equal")
+    ax.axis("off")
+
+
+def draw_half_pitch(ax, colour="#B8BEC8", start=60):
+    """Draw the attacking end with the goal at the top.
+
+    Everything is turned, so plot StatsBomb's y across and its x up:
+    ax.scatter(table["y"], table["x"]). start is where the drawing is cut off:
+    60 is the halfway line, 75 is closer to goal.
+    """
+    style = dict(fill=False, edgecolor=colour, linewidth=1.2, zorder=1)
+    ax.plot([0, 0, 80, 80], [start, 120, 120, start], color=colour, linewidth=1.2, zorder=1)
+    ax.add_patch(Rectangle((18, 102), 44, 18, **style))                       # penalty area
+    ax.add_patch(Rectangle((30, 114), 20, 6, **style))                        # six-yard box
+    ax.add_patch(Rectangle((36, 120), 8, 2, **style))                         # goal
+    ax.add_patch(Arc((40, 108), 20, 20, theta1=217, theta2=323, edgecolor=colour,
+                     linewidth=1.2, zorder=1))
+    ax.scatter(40, 108, s=6, color=colour, zorder=1)
+    if start <= 60:
+        ax.plot([0, 80], [60, 60], color=colour, linewidth=1.2, zorder=1)
+        ax.add_patch(Arc((40, 60), 20, 20, theta1=0, theta2=180, edgecolor=colour,
+                         linewidth=1.2, zorder=1))
+    ax.set_xlim(-2, 82)
+    ax.set_ylim(start - 1, 123)
     ax.set_aspect("equal")
     ax.axis("off")
 
