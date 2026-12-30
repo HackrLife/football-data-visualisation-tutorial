@@ -371,7 +371,7 @@ draw_move(move, "Messi puts Argentina 3-2 up", "2022 World Cup final, extra time
 
 ## Three sizes of football data
 
-The same match can be written down in more or less detail. You've now met two of the three.
+The same match can be written down in more or less detail. You've just used the middle one.
 
 | Kind | One row is | What it can tell you | What it can't |
 |---|---|---|---|
