@@ -6,12 +6,12 @@ Next: chapters 13, 14 and 15. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
-| 1 | What data is, and what football data is | Ready | Yes | Yes | No |
-| 2 | Getting started in Colab and just enough Python | Ready | Yes | Yes | No |
-| 3 | Getting free football data and opening it | Ready | Yes | Yes | No |
-| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | Yes | No |
-| 5 | Cleaning, sorting and filtering | Ready | Yes | Yes | No |
-| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | Yes | No |
+| 1 | What data is, and what football data is | Ready | Yes | No | No |
+| 2 | Getting started in Colab and just enough Python | Ready | Yes | No | No |
+| 3 | Getting free football data and opening it | Ready | Yes | No | No |
+| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | No | No |
+| 5 | Cleaning, sorting and filtering | Ready | Yes | No | No |
+| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | No | No |
 | 7 | Asking a good football question | Ready | Yes | No | No |
 | 8 | Choosing the right analysis and chart | Ready | Yes | No | No |
 | 9 | Turning analysis into insight | Ready | Yes | No | No |
