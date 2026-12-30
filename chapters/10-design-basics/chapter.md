@@ -1,4 +1,6 @@
-# Chapter 10: Design basics and your first finished chart
+# How to draw a football pitch in Python and plot goals on it
+
+Chapter 10 of 33 in the free [football data course](../../README.md). You can also [read it on barcafutbol.com](https://www.barcafutbol.com/analytics-course-10-design-basics/).
 
 [![Open the lesson in Colab](https://img.shields.io/badge/Open%20in%20Colab-Lesson-F47230?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/10-design-basics/lesson.ipynb)
 [![Open the test in Colab](https://img.shields.io/badge/Open%20in%20Colab-Test-257DE0?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/10-design-basics/test.ipynb)

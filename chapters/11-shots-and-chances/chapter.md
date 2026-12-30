@@ -1,4 +1,6 @@
-# Chapter 11: Shots and chances
+# How to make a shot map and an xG timeline in Python
+
+Chapter 11 of 33 in the free [football data course](../../README.md). You can also [read it on barcafutbol.com](https://www.barcafutbol.com/analytics-course-11-shots-and-chances/).
 
 [![Open the lesson in Colab](https://img.shields.io/badge/Open%20in%20Colab-Lesson-F47230?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/11-shots-and-chances/lesson.ipynb)
 [![Open the test in Colab](https://img.shields.io/badge/Open%20in%20Colab-Test-257DE0?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/11-shots-and-chances/test.ipynb)

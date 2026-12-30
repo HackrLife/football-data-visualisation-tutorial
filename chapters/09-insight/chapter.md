@@ -1,4 +1,6 @@
-# Chapter 9: Turning analysis into insight
+# How to tell if a football stat means anything or is just luck
+
+Chapter 9 of 33 in the free [football data course](../../README.md). You can also [read it on barcafutbol.com](https://www.barcafutbol.com/analytics-course-9-insight/).
 
 [![Open the lesson in Colab](https://img.shields.io/badge/Open%20in%20Colab-Lesson-F47230?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/09-insight/lesson.ipynb)
 [![Open the test in Colab](https://img.shields.io/badge/Open%20in%20Colab-Test-257DE0?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/09-insight/test.ipynb)

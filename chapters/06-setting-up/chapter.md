@@ -1,4 +1,6 @@
-# Chapter 6: Setting data up for a chart
+# How to calculate per 90 stats from football data in Python
+
+Chapter 6 of 33 in the free [football data course](../../README.md). You can also [read it on barcafutbol.com](https://www.barcafutbol.com/analytics-course-6-setting-up/).
 
 [![Open the lesson in Colab](https://img.shields.io/badge/Open%20in%20Colab-Lesson-F47230?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/06-setting-up/lesson.ipynb)
 [![Open the test in Colab](https://img.shields.io/badge/Open%20in%20Colab-Test-257DE0?logo=googlecolab)](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/06-setting-up/test.ipynb)

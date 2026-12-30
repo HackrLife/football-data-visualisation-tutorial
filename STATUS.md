@@ -6,18 +6,18 @@ Next: chapters 13, 14 and 15. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
-| 1 | What data is, and what football data is | Ready | Yes | Yes | No |
-| 2 | Getting started in Colab and just enough Python | Ready | Yes | Yes | No |
-| 3 | Getting free football data and opening it | Ready | Yes | Yes | No |
-| 4 | Reading football data: matches, line-ups, events, coordinates | Ready | Yes | Yes | No |
-| 5 | Cleaning, sorting and filtering | Ready | Yes | Yes | No |
-| 6 | Setting data up: grouping, per 90, percentages, percentiles, fair samples | Ready | Yes | Yes | No |
-| 7 | Asking a good football question | Ready | Yes | Yes | No |
-| 8 | Choosing the right analysis and chart | Ready | Yes | Yes | No |
-| 9 | Turning analysis into insight | Ready | Yes | Yes | No |
-| 10 | Design basics and your first finished chart | Ready | Yes | Yes | No |
-| 11 | Shots and chances | Ready | Yes | Yes | No |
-| 12 | Summing up a match | Ready | Yes | Yes | No |
+| 1 | How football data works: a World Cup final goal in 13 rows | Ready | Yes | Yes | No |
+| 2 | How to start Python for football analysis in Google Colab | Ready | Yes | Yes | No |
+| 3 | How to get free football data in Python with StatsBomb | Ready | Yes | Yes | No |
+| 4 | How to read StatsBomb event data: line-ups, events and coordinates | Ready | Yes | Yes | No |
+| 5 | How to clean football data in Python with pandas | Ready | Yes | Yes | No |
+| 6 | How to calculate per 90 stats from football data in Python | Ready | Yes | Yes | No |
+| 7 | How to ask a football question that data can answer | Ready | Yes | Yes | No |
+| 8 | How to choose the right chart for football data | Ready | Yes | Yes | No |
+| 9 | How to tell if a football stat means anything or is just luck | Ready | Yes | Yes | No |
+| 10 | How to draw a football pitch in Python and plot goals on it | Ready | Yes | Yes | No |
+| 11 | How to make a shot map and an xG timeline in Python | Ready | Yes | Yes | No |
+| 12 | How to make match stats bars and a player comparison table in Python | Ready | Yes | Yes | No |
 | 13 | Passes and carries on the pitch | Planned | No | No | No |
 | 14 | Kinds of pass | Planned | No | No | No |
 | 15 | Heatmaps and zones | Planned | No | No | No |
