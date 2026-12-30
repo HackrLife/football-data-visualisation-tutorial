@@ -122,6 +122,7 @@ match_stats_bars(3869685, "Your title", "2022 World Cup final", teams=["Argentin
 To choose your own rows, make the table yourself and hand it over in place of the number.
 
 ```python
+from course_data import get
 from match_charts import player_totals, per_90, comparison_table
 
 totals = player_totals("Barcelona", get("matches/11/27.json"))

@@ -116,6 +116,7 @@ xg_timeline(3943043, "Your title", "Euro 2024 final")
 For shots conceded, give it a team and a match list:
 
 ```python
+from course_data import get
 from shot_charts import shots_conceded, shots_conceded_map
 
 table = shots_conceded("Aston Villa", get("matches/2/27.json"))
