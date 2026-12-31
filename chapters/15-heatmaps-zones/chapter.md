@@ -650,7 +650,7 @@ Do these without looking back at the code for as long as you can.
 ## The notebooks
 
 1. **[Lesson](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/15-heatmaps-zones/lesson.ipynb).** All three charts, built a piece at a time. The last one opens a whole Premier League season, so give it a few minutes.
-2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/15-heatmaps-zones/test.ipynb).** Eight exercises that mark themselves, from a World Cup final and a title-winning season.
+2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/15-heatmaps-zones/test.ipynb).** Eight exercises that mark themselves, from the Euro 2024 final and a title-winning season.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/15-heatmaps-zones/answers.ipynb).** Every exercise explained.
 
 Before this: [chapter 14](../14-kinds-of-pass/chapter.md).
