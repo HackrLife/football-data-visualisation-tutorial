@@ -456,7 +456,7 @@ add_credit(fig)
 
 ### How to read it
 
-Start with the two darkest zones on Leverkusen's side. They're just past the halfway line, one to the left of the centre circle and one to the right. Now find the darkest zone on the other side. It's in front of the opponents' own goal. Goal kicks aren't in here, so those are passes played with Leverkusen up the pitch and no easy way out.
+Start with the two darkest zones on Leverkusen's side. They're just past the halfway line, one to the left of the centre circle and one to the right. Now find the darkest zone on the other side. It's in front of the opponents' own goal. That's where a goalkeeper passes from, and goal kicks aren't even counted here.
 
 Does every good team have a map like this? From one season of one team we can't say. To know what's special about a team, you have to put it next to the others.
 
