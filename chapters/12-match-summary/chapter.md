@@ -769,7 +769,7 @@ Do these without looking back at the code for as long as you can.
 2. **[Test](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/12-match-summary/test.ipynb).** Eight exercises that mark themselves: a World Cup final, then Messi, Suárez and Neymar.
 3. **[Answers](https://colab.research.google.com/github/HackrLife/football-data-visualisation-tutorial/blob/main/chapters/12-match-summary/answers.ipynb).** Every exercise explained.
 
-Before this: [chapter 11](../11-shots-and-chances/chapter.md).
+Before this: [chapter 11](../11-shots-and-chances/chapter.md). Next: [chapter 13](../13-passes-and-carries/chapter.md).
 
 ---
 
