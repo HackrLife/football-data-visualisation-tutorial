@@ -25,9 +25,9 @@ Chapter 2 ends with a first tiny chart, so learners see a result early.
 
 - [`chapters/11-shots-and-chances/`](chapters/11-shots-and-chances/chapter.md) **Shots and chances** (ready): Shot map, Shots conceded map, Cumulative xG timeline
 - [`chapters/12-match-summary/`](chapters/12-match-summary/chapter.md) **Summing up a match** (ready): Match stats bars, Player comparison table
-- `chapters/13-passes-and-carries/` **Passes and carries on the pitch**: Pass map, Passes into the box, Carry map
-- `chapters/14-kinds-of-pass/` **Kinds of pass**: Cross map, Through ball and switch map, Ball receipt map
-- `chapters/15-heatmaps-zones/` **Heatmaps and zones**: Touch heatmap, Zone grid map, Heatmap compared with average
+- [`chapters/13-passes-and-carries/`](chapters/13-passes-and-carries/chapter.md) **Passes and carries on the pitch** (ready): Pass map, Passes into the box, Carry map
+- [`chapters/14-kinds-of-pass/`](chapters/14-kinds-of-pass/chapter.md) **Kinds of pass** (ready): Cross map, Through ball and switch map, Ball receipt map
+- [`chapters/15-heatmaps-zones/`](chapters/15-heatmaps-zones/chapter.md) **Heatmaps and zones** (ready): Touch heatmap, Zone grid map, Heatmap compared with average
 - `chapters/16-defending/` **Defending and pressing**: Defensive actions map, Pressure map, Counterpressure and high regains map
 - `chapters/17-duels/` **Duels and losing the ball**: Take-on and turnover map, Aerial duel chart
 - `chapters/18-team-shape/` **Team shape**: Average positions

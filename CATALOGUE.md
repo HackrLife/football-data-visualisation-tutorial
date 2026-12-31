@@ -11,15 +11,15 @@
 | 3 | Cumulative xG timeline | How did the balance of chances change during the match? | [Opta Analyst match report](https://theanalyst.com/articles/manchester-city-vs-chelsea-stats-premier-league-december-2026) | shot minute, team, xG, outcome; penalty shootout left out | 2022 World Cup final, match 3869685 | Easy | 11 | [Ready](chapters/11-shots-and-chances/chapter.md) |
 | 4 | Match stats bars | How did the two teams compare in one match? | To be added | match event totals | Euro 2024 final, match 3943043 | Easy | 12 | [Ready](chapters/12-match-summary/chapter.md) |
 | 5 | Player comparison table | How do a few players compare, number by number? | To be added | season events, minutes | Premier League 2015/16 (380 matches) | Easy | 12 | [Ready](chapters/12-match-summary/chapter.md) |
-| 6 | Pass map | Where did one player pass the ball? | To be added | pass start, end, outcome | Euro 2024 final, match 3943043 | Easy | 13 | Planned |
-| 7 | Passes into the box | Who gets the ball into the penalty area? | To be added | pass start, end, outcome | Bayer Leverkusen, Bundesliga 2023/24 (34 matches) | Easy | 13 | Planned |
-| 8 | Carry map | Where did a player run with the ball? | To be added | carry start and end | Euro 2024 final, match 3943043 | Easy | 13 | Planned |
-| 9 | Cross map | Where do crosses come from and where do they land? | To be added | pass cross flag, start, end, outcome | Premier League 2015/16 (380 matches) | Easy | 14 | Planned |
-| 10 | Through ball and switch map | Who plays the passes that split or stretch a defence? | To be added | pass through ball and switch flags | Premier League 2015/16 (380 matches) | Easy | 14 | Planned |
-| 11 | Ball receipt map | Where does a player receive the ball? | To be added | ball receipt events | Euro 2024 final, match 3943043 | Easy | 14 | Planned |
-| 12 | Touch heatmap | Where did a player or team do their work? | To be added | event locations | 2022 World Cup final, match 3869685 | Easy | 15 | Planned |
-| 13 | Zone grid map | Which areas of the pitch does a team use most? | To be added | event locations binned into zones | Bayer Leverkusen, Bundesliga 2023/24 (34 matches) | Easy | 15 | Planned |
-| 14 | Heatmap compared with average | Where does a team do more or less than others? | To be added | event locations for every team | Premier League 2015/16 (380 matches) | Medium | 15 | Planned |
+| 6 | Pass map | Where did one player pass the ball? | To be added | pass start, end, outcome | Euro 2024 final, match 3943043 | Easy | 13 | [Ready](chapters/13-passes-and-carries/chapter.md) |
+| 7 | Passes into the box | Who gets the ball into the penalty area? | To be added | pass start, end, outcome | Bayer Leverkusen, Bundesliga 2023/24 (34 matches) | Easy | 13 | [Ready](chapters/13-passes-and-carries/chapter.md) |
+| 8 | Carry map | Where did a player run with the ball? | To be added | carry start and end | Euro 2024 final, match 3943043 | Easy | 13 | [Ready](chapters/13-passes-and-carries/chapter.md) |
+| 9 | Cross map | Where do crosses come from and where do they land? | To be added | pass cross flag, start, end, outcome | Premier League 2015/16 (380 matches) | Easy | 14 | [Ready](chapters/14-kinds-of-pass/chapter.md) |
+| 10 | Through ball and switch map | Who plays the passes that split or stretch a defence? | To be added | pass through ball and switch flags | Premier League 2015/16 (380 matches) | Easy | 14 | [Ready](chapters/14-kinds-of-pass/chapter.md) |
+| 11 | Ball receipt map | Where does a player receive the ball? | To be added | ball receipt events | Euro 2024 final, match 3943043 | Easy | 14 | [Ready](chapters/14-kinds-of-pass/chapter.md) |
+| 12 | Touch heatmap | Where did a player or team do their work? | To be added | event locations | 2022 World Cup final, match 3869685 | Easy | 15 | [Ready](chapters/15-heatmaps-zones/chapter.md) |
+| 13 | Zone grid map | Which areas of the pitch does a team use most? | To be added | event locations binned into zones | Bayer Leverkusen, Bundesliga 2023/24 (34 matches) | Easy | 15 | [Ready](chapters/15-heatmaps-zones/chapter.md) |
+| 14 | Heatmap compared with average | Where does a team do more or less than others? | To be added | event locations for every team | Premier League 2015/16 (380 matches) | Medium | 15 | [Ready](chapters/15-heatmaps-zones/chapter.md) |
 | 15 | Defensive actions map | Where does a player or team defend? | To be added | tackles, interceptions, recoveries, blocks, clearances | 2023 Women's World Cup final, match 3906390 | Easy | 16 | Planned |
 | 16 | Pressure map | Where does a team press? | To be added | pressure events | Euro 2024 final, match 3943043 | Easy | 16 | Planned |
 | 17 | Counterpressure and high regains map | Where does a team win the ball back quickly? | To be added | pressure, counterpress flag, recoveries, interceptions | Euro 2024 final, match 3943043 | Easy | 16 | Planned |

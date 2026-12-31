@@ -1,8 +1,8 @@
 # Status
 
-Chapters finished: 12 of 33. Updated 30 December 2026.
+Chapters finished: 15 of 33. Updated 31 December 2026.
 
-Next: chapters 13, 14 and 15. Three chapters are added a day.
+Next: chapters 16, 17 and 18. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
@@ -18,9 +18,9 @@ Next: chapters 13, 14 and 15. Three chapters are added a day.
 | 10 | How to draw a football pitch in Python and plot goals on it | Ready | Yes | Yes | No |
 | 11 | How to make a shot map and an xG timeline in Python | Ready | Yes | Yes | No |
 | 12 | How to make match stats bars and a player comparison table in Python | Ready | Yes | Yes | No |
-| 13 | Passes and carries on the pitch | Planned | No | No | No |
-| 14 | Kinds of pass | Planned | No | No | No |
-| 15 | Heatmaps and zones | Planned | No | No | No |
+| 13 | How to make a pass map and a carry map in Python | Ready | Yes | No | No |
+| 14 | How to map crosses, through balls and switches in Python | Ready | Yes | No | No |
+| 15 | How to make a football heatmap and a zone map in Python | Ready | Yes | No | No |
 | 16 | Defending and pressing | Planned | No | No | No |
 | 17 | Duels and losing the ball | Planned | No | No | No |
 | 18 | Team shape | Planned | No | No | No |
