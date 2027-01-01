@@ -1,8 +1,8 @@
 # Status
 
-Chapters finished: 15 of 33. Updated 31 December 2026.
+Chapters finished: 18 of 33. Updated 1 January 2027.
 
-Next: chapters 16, 17 and 18. Three chapters are added a day.
+Next: chapters 19, 20 and 21. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
@@ -21,9 +21,9 @@ Next: chapters 16, 17 and 18. Three chapters are added a day.
 | 13 | How to make a pass map and a carry map in Python | Ready | Yes | No | No |
 | 14 | How to map crosses, through balls and switches in Python | Ready | Yes | No | No |
 | 15 | How to make a football heatmap and a zone map in Python | Ready | Yes | No | No |
-| 16 | Defending and pressing | Planned | No | No | No |
-| 17 | Duels and losing the ball | Planned | No | No | No |
-| 18 | Team shape | Planned | No | No | No |
+| 16 | How to map defending and pressing in football with Python | Ready | Yes | No | No |
+| 17 | How to chart dribbles, turnovers and aerial duels in Python | Ready | Yes | No | No |
+| 18 | How to make an average position map in Python | Ready | Yes | No | No |
 | 19 | Ranking players | Planned | No | No | No |
 | 20 | Comparing the crowd | Planned | No | No | No |
 | 21 | Change over time | Planned | No | No | No |
