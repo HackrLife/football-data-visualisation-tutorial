@@ -1,8 +1,8 @@
 # Status
 
-Chapters finished: 18 of 33. Updated 1 January 2027.
+Chapters finished: 21 of 33. Updated 2 January 2027.
 
-Next: chapters 19, 20 and 21. Three chapters are added a day.
+Next: chapters 22, 23 and 24. Three chapters are added a day.
 
 | | Chapter | GitHub | Ghost draft | On barcafutbol.com | On Medium |
 |--|--|--|--|--|--|
@@ -24,9 +24,9 @@ Next: chapters 19, 20 and 21. Three chapters are added a day.
 | 16 | How to map defending and pressing in football with Python | Ready | Yes | No | No |
 | 17 | How to chart dribbles, turnovers and aerial duels in Python | Ready | Yes | No | No |
 | 18 | How to make an average position map in Python | Ready | Yes | No | No |
-| 19 | Ranking players | Planned | No | No | No |
-| 20 | Comparing the crowd | Planned | No | No | No |
-| 21 | Change over time | Planned | No | No | No |
+| 19 | How to rank football players in Python with bars, lollipops and percentiles | Ready | Yes | No | No |
+| 20 | How to compare every team and player in Python with scatter plots and beeswarms | Ready | Yes | No | No |
+| 21 | How to show football trends in Python with rolling xG and match momentum | Ready | Yes | No | No |
 | 22 | Moving the ball forward | Planned | No | No | No |
 | 23 | Pass networks | Planned | No | No | No |
 | 24 | Involvement in attacks | Planned | No | No | No |

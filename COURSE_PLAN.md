@@ -31,9 +31,9 @@ Chapter 2 ends with a first tiny chart, so learners see a result early.
 - [`chapters/16-defending/`](chapters/16-defending/chapter.md) **Defending and pressing** (ready): Defensive actions map, Pressure map, Counterpressure and high regains map
 - [`chapters/17-duels/`](chapters/17-duels/chapter.md) **Duels and losing the ball** (ready): Take-on and turnover map, Aerial duel chart
 - [`chapters/18-team-shape/`](chapters/18-team-shape/chapter.md) **Team shape** (ready): Average positions
-- `chapters/19-ranking-players/` **Ranking players**: Ranked bar and lollipop, Percentile bars
-- `chapters/20-comparing-the-crowd/` **Comparing the crowd**: Scatter with average lines, Beeswarm
-- `chapters/21-change-over-time/` **Change over time**: Season trend lines, Rolling xG trend, Match momentum chart (our own simple version)
+- [`chapters/19-ranking-players/`](chapters/19-ranking-players/chapter.md) **Ranking players** (ready): Ranked bar and lollipop, Percentile bars
+- [`chapters/20-comparing-the-crowd/`](chapters/20-comparing-the-crowd/chapter.md) **Comparing the crowd** (ready): Scatter with average lines, Beeswarm
+- [`chapters/21-change-over-time/`](chapters/21-change-over-time/chapter.md) **Change over time** (ready): Season trend lines, Rolling xG trend, Match momentum chart (our own simple version)
 - `chapters/22-progression/` **Moving the ball forward**: Progressive passes, Progressive carries, Deep progressions map
 - `chapters/23-pass-network/` **Pass networks**: Pass network, xGChain passing network
 - `chapters/24-involvement/` **Involvement in attacks**: xGChain and xGBuildup bars
