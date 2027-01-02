@@ -18,15 +18,15 @@ Next: chapters 22, 23 and 24. Three chapters are added a day.
 | 10 | How to draw a football pitch in Python and plot goals on it | Ready | Yes | Yes | No |
 | 11 | How to make a shot map and an xG timeline in Python | Ready | Yes | Yes | No |
 | 12 | How to make match stats bars and a player comparison table in Python | Ready | Yes | Yes | No |
-| 13 | How to make a pass map and a carry map in Python | Ready | Yes | No | No |
-| 14 | How to map crosses, through balls and switches in Python | Ready | Yes | No | No |
-| 15 | How to make a football heatmap and a zone map in Python | Ready | Yes | No | No |
-| 16 | How to map defending and pressing in football with Python | Ready | Yes | No | No |
-| 17 | How to chart dribbles, turnovers and aerial duels in Python | Ready | Yes | No | No |
-| 18 | How to make an average position map in Python | Ready | Yes | No | No |
-| 19 | How to rank football players in Python with bars, lollipops and percentiles | Ready | Yes | No | No |
-| 20 | How to compare every team and player in Python with scatter plots and beeswarms | Ready | Yes | No | No |
-| 21 | How to show football trends in Python with rolling xG and match momentum | Ready | Yes | No | No |
+| 13 | How to make a pass map and a carry map in Python | Ready | Yes | Yes | No |
+| 14 | How to map crosses, through balls and switches in Python | Ready | Yes | Yes | No |
+| 15 | How to make a football heatmap and a zone map in Python | Ready | Yes | Yes | No |
+| 16 | How to map defending and pressing in football with Python | Ready | Yes | Yes | No |
+| 17 | How to chart dribbles, turnovers and aerial duels in Python | Ready | Yes | Yes | No |
+| 18 | How to make an average position map in Python | Ready | Yes | Yes | No |
+| 19 | How to rank football players in Python with bars, lollipops and percentiles | Ready | Yes | Yes | No |
+| 20 | How to compare every team and player in Python with scatter plots and beeswarms | Ready | Yes | Yes | No |
+| 21 | How to show football trends in Python with rolling xG and match momentum | Ready | Yes | Yes | No |
 | 22 | Moving the ball forward | Planned | No | No | No |
 | 23 | Pass networks | Planned | No | No | No |
 | 24 | Involvement in attacks | Planned | No | No | No |
